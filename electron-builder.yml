@@ -1,0 +1,21 @@
+appId: com.rts.selector-auto
+productName: RTS Selector Auto
+directories:
+  output: dist-electron
+  buildResources: assets
+files:
+  - dist/**/*
+  - package.json
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: RTS-Selector-Auto-v0.1-win-x64.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+mac:
+  target: dmg
+linux:
+  target: AppImage

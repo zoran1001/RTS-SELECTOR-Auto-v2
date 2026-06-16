@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+.env
+*.log
+outputs/
+logs/
+credentials/
+service-account.json
+google-credentials.json
+*.secret.*
